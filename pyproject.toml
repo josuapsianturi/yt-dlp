@@ -88,7 +88,7 @@ pin-curl-cffi = [
     "markdown-it-py==4.0.0 ; implementation_name == 'cpython'",
     "mdurl==0.1.2 ; implementation_name == 'cpython'",
     "pycparser==3.0 ; implementation_name == 'cpython'",
-    "pygments==2.19.2 ; implementation_name == 'cpython'",
+    "pygments==2.20.0 ; implementation_name == 'cpython'",
     "rich==14.3.3 ; implementation_name == 'cpython'",
 ]
 pin-secretstorage = [
